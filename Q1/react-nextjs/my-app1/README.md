@@ -1,5 +1,7 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+> Note: This project is stored under `Q1/react-nextjs/my-app1` in the repository.
+
 ## Getting Started
 
 First, run the development server:
